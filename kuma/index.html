@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Premium luxury photography portfolio – capturing timeless moments with cinematic precision." />
+  <meta name="keywords" content="photographer, portfolio, luxury, photography, fine art" />
+  <meta name="author" content="Kuma Photography" />
+  <title>Kuma Photography | Luxury Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========================
+       CUSTOM CURSOR
+  ======================== -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ========================
+       SCROLL PROGRESS BAR
+  ======================== -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ========================
+       PRELOADER
+  ======================== -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-logo">K</div>
+      <p class="preloader-text">Loading Portfolio...</p>
+      <div class="preloader-bar"><div class="preloader-fill" id="preloaderFill"></div></div>
+    </div>
+  </div>
+
+  <!-- ========================
+       NAVIGATION
+  ======================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">KUMA</div>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="#home"       class="nav-link active" data-section="home">Home</a></li>
+      <li><a href="#about"      class="nav-link" data-section="about">About</a></li>
+      <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+      <li><a href="#projects"   class="nav-link" data-section="projects">Projects</a></li>
+      <li><a href="#contact"    class="nav-link" data-section="contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ========================
+       HOME SECTION
+  ======================== -->
+  <section id="home" class="section hero-section">
+    <div class="hero-bg" id="heroBg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content reveal">
+      <div class="circle-wrapper">
+        <img src="images/circle.png" alt="Photographer" class="circle-img" id="circleImg" />
+      </div>
+      <h1 class="hero-title">KUMA</h1>
+      <p class="hero-subtitle">Visual Storyteller &amp; Fine Art Photographer</p>
+      <div class="hero-divider"></div>
+      <a href="#about" class="hero-cta">Discover My Work</a>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ========================
+       ABOUT SECTION
+  ======================== -->
+  <section id="about" class="section about-section">
+    <div class="about-bg"></div>
+    <div class="about-overlay"></div>
+    <div class="about-content reveal">
+      <span class="section-label">About Me</span>
+      <h2 class="section-title">Through My Lens,<br />The World Speaks</h2>
+      <div class="gold-line"></div>
+      <p class="about-text">
+        I am a luxury fine-art photographer with a passion for capturing moments that transcend time.
+        Every frame I compose tells a story — raw, authentic, and breathtakingly beautiful.
+        From dramatic landscapes to intimate portraits, my work reflects an unwavering commitment
+        to craftsmanship, light, and emotion.
+      </p>
+      <p class="about-text">
+        With over a decade of experience working across five continents, my images have graced
+        the pages of international publications and the walls of private collections worldwide.
+      </p>
+      <div class="about-stats">
+        <div class="stat-item">
+          <span class="stat-number">10+</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">500+</span>
+          <span class="stat-label">Projects</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">50+</span>
+          <span class="stat-label">Awards</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================
+       EXPERIENCE SECTION
+  ======================== -->
+  <section id="experience" class="section experience-section">
+    <div class="section-bg-dark"></div>
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Gallery I</span>
+        <h2 class="section-title">Behind The Lens</h2>
+        <div class="gold-line centered"></div>
+      </div>
+
+      <div class="exp-slider reveal">
+        <div class="exp-image-wrap">
+          <img src="images/3rd.png" alt="Experience 1" class="exp-img active" id="expImg1" loading="lazy" />
+          <img src="images/4th.png" alt="Experience 2" class="exp-img"        id="expImg2" loading="lazy" />
+        </div>
+        <div class="slider-controls">
+          <button class="slider-btn active" data-exp="1" aria-label="Image 1">1</button>
+          <button class="slider-btn"        data-exp="2" aria-label="Image 2">2</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================
+       PROJECTS SECTION
+  ======================== -->
+  <section id="projects" class="section projects-section">
+    <div class="section-bg-dark"></div>
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Gallery II</span>
+        <h2 class="section-title">Selected Works</h2>
+        <div class="gold-line centered"></div>
+        <p class="section-subtitle">Click any image to view fullscreen</p>
+      </div>
+
+      <div class="proj-slider reveal">
+        <div class="proj-image-wrap">
+          <img src="images/5th.png" alt="Project 1" class="proj-img active" data-index="0" loading="lazy" />
+          <img src="images/6th.png" alt="Project 2" class="proj-img"        data-index="1" loading="lazy" />
+          <img src="images/7th.png" alt="Project 3" class="proj-img"        data-index="2" loading="lazy" />
+          <img src="images/8th.png" alt="Project 4" class="proj-img"        data-index="3" loading="lazy" />
+          <img src="images/9th.png" alt="Project 5" class="proj-img"        data-index="4" loading="lazy" />
+        </div>
+        <div class="slider-controls">
+          <button class="slider-btn active" data-proj="1" aria-label="Project 1">1</button>
+          <button class="slider-btn"        data-proj="2" aria-label="Project 2">2</button>
+          <button class="slider-btn"        data-proj="3" aria-label="Project 3">3</button>
+          <button class="slider-btn"        data-proj="4" aria-label="Project 4">4</button>
+          <button class="slider-btn"        data-proj="5" aria-label="Project 5">5</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================
+       LIGHTBOX
+  ======================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+    <div class="lightbox-overlay" id="lightboxOverlay"></div>
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+    <button class="lightbox-prev"  id="lightboxPrev"  aria-label="Previous">&#8249;</button>
+    <button class="lightbox-next"  id="lightboxNext"  aria-label="Next">&#8250;</button>
+    <div class="lightbox-img-wrap">
+      <img src="" alt="Full size" class="lightbox-img" id="lightboxImg" />
+    </div>
+    <div class="lightbox-counter" id="lightboxCounter"></div>
+  </div>
+
+  <!-- ========================
+       CONTACT SECTION
+  ======================== -->
+  <section id="contact" class="section contact-section">
+    <div class="section-bg-dark"></div>
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Get In Touch</span>
+        <h2 class="section-title">Let's Create Together</h2>
+        <div class="gold-line centered"></div>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-card glass reveal">
+          <div class="contact-icon">✉</div>
+          <h3 class="contact-label">Email</h3>
+          <a href="mailto:kuma@photography.com" class="contact-value">kuma@photography.com</a>
+        </div>
+        <div class="contact-card glass reveal">
+          <div class="contact-icon">✆</div>
+          <h3 class="contact-label">Phone</h3>
+          <a href="tel:+911234567890" class="contact-value">+91 123 456 7890</a>
+        </div>
+        <div class="contact-card glass reveal">
+          <div class="contact-icon">&#9671;</div>
+          <h3 class="contact-label">Instagram</h3>
+          <a href="https://instagram.com/kuma.photography" target="_blank" rel="noopener" class="contact-value">@kuma.photography</a>
+        </div>
+        <div class="contact-card glass reveal">
+          <div class="contact-icon">&#9993;</div>
+          <h3 class="contact-label">WhatsApp</h3>
+          <a href="https://wa.me/911234567890" target="_blank" rel="noopener" class="contact-value">Chat on WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="contact-cta reveal">
+        <p class="contact-tagline">Available for commissions, collaborations &amp; editorial projects worldwide.</p>
+        <a href="mailto:kuma@photography.com" class="cta-btn">Book a Session</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================
+       FOOTER
+  ======================== -->
+  <footer class="footer">
+    <div class="footer-brand">KUMA</div>
+    <p class="footer-text">© 2026 All Rights Reserved</p>
+    <p class="footer-sub">Crafted with Passion for Photography</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
